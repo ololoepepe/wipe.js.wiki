@@ -57,6 +57,27 @@ See ```config.json.example``` for configuration example.
 }
 ```
 
+# Proxies
+
+Create ```proxies.json```. See ```proxies.json.example``` for configuration example.
+
+```
+[
+    {
+        "host": "127.0.0.1",
+        "port": 8080,
+        "login": "login",
+        "password": "password"
+    }
+]
+```
+
+**Note:** You HAVE to create ```proxies.json```. If you do not want to use proxies, just insert an empty list:
+
+```
+[]
+```
+
 # Files
 
 Just put some images (or other fils) into the ```files``` subdirectory.
