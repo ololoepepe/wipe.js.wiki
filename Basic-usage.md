@@ -18,7 +18,7 @@ If you just copied the default settings, the web interface will be available at 
 
 # Time to wipe!
 
-1. Press "Add task button".
+1. Press "Add task" button.
 2. Enter task ID (for example, a URL of the target thread).
 3. Select a plugin (plugins correspond to the imageboard engines).
 4. Select captcha type (or leave it "----" if there is no captcha).
