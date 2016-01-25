@@ -14,7 +14,7 @@ node ./app.js
 
 # Web interface
 
-If you hust copied the default settings, the web interface will be available at http://localhost:8080.
+If you just copied the default settings, the web interface will be available at http://localhost:8080.
 
 # Time to wipe!
 
