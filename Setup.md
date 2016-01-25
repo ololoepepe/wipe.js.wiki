@@ -80,7 +80,7 @@ Create ```proxies.json```. See ```proxies.json.example``` for configuration exam
 
 # Files
 
-Just put some images (or other fils) into the ```files``` subdirectory.
+Just put some images (or other files) into the ```files``` subdirectory.
 
 # Speeding up
 
