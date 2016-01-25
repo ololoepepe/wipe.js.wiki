@@ -10,7 +10,7 @@
 
 Listed in package.json. Just ```npm install``` them. Type the following in your terminal/console:
 ```
-npm install --save deep-equal dot express express-device formidable fs-ext jsdom merge mkpath moment promisify-node q-io readline-sync request uuid
+npm install deep-equal dot express express-device formidable fs-ext jsdom merge mkpath moment promisify-node q-io readline-sync request uuid
 ```
 
 # Patching
