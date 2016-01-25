@@ -65,9 +65,9 @@ Create ```proxies.json```. See ```proxies.json.example``` for configuration exam
 [
     {
         "host": "127.0.0.1",
-        "port": 8080,
-        "login": "login",
-        "password": "password"
+        "port": 8080, /*Optional*/
+        "login": "login", /*Optional*/
+        "password": "password" /*Optional*/
     }
 ]
 ```
