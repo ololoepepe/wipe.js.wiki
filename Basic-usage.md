@@ -36,4 +36,4 @@ If you just copied the default settings, the web interface will be available at 
 
 You may stop task execution with the corresponding button and start it again later.
 
-You may also completely remove the task withe the "Remove" button.
+You may also completely remove the task with the "Remove" button.
