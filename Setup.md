@@ -57,6 +57,10 @@ See ```config.json.example``` for configuration example.
 }
 ```
 
+# Files
+
+Just put some images (or other file types) into the ```files``` subdirectory.
+
 # Speeding up
 
 Create a ramdisk:
