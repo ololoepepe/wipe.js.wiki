@@ -78,6 +78,11 @@ Create ```proxies.json```. See ```proxies.json.example``` for configuration exam
 []
 ```
 
+
+# Adding site-specific data
+
+You **MUST** create a ```public/js/data.js``` file with valid content. See ```public/js/data.js.example``` for an example. Currently ```site.pathPrefix``` must be specified only. If you are running wipe.js as a separate site, just specify an empty string. If there are several sites running (for example, wipe.js is under the ```site.com/yourprefix/``` prefix), you must specify that prefix (```yourprefix/``` according to the example).
+
 # Files
 
 Just put some images (or other files) into the ```files``` subdirectory.
@@ -102,3 +107,9 @@ Now specify the path in ```config.json```:
 ```
 
 100-200 MB of memory should be enough.
+
+# Problems NOT related to the engine itself
+
+## ```file``` utility outputs wrong MIME type for some MP3 files
+
+[Solution](http://superuser.com/questions/239846/file-i-returns-wrong-mime-type-for-an-mp3-with-integrated-image-thumbnail).
